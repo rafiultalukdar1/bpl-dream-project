@@ -12,6 +12,7 @@ const PlayerCard = ({player, setAvailableBalance, availableBalance, purchasedPla
         }
         if(purchasedPlayers.length === 6){
             alert("6 Players already selected")
+            return
         }
         setIsSelected(true),
         setAvailableBalance(availableBalance - playerPrice)
