@@ -1,0 +1,14 @@
+import React from 'react';
+import SelectedCard from '../SelectedCard/SelectedCard';
+
+const SelectedPlayers = ({purchasedPlayers, removePlayer}) => {
+    return (
+        <div>
+            {
+                purchasedPlayers.map(player => <SelectedCard player={player} removePlayer={removePlayer}></SelectedCard>)
+            }
+        </div>
+    );
+};
+
+export default SelectedPlayers;

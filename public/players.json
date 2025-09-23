@@ -1,0 +1,110 @@
+[
+  {
+    "playerImage": "https://i.ibb.co.com/SDMXWFX0/1696748634550-Shakib-Al-Hasan.jpg",
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playingRole": "All-rounder",
+    "rating": 9.5,
+    "style": "Left",
+    "price": "$150,000"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/nMt8kbTK/images.jpg",
+    "playerName": "Tamim Iqbal",
+    "playerCountry": "Bangladesh",
+    "playingRole": "Batsman",
+    "rating": 8.7,
+    "style": "Left",
+    "price": "$120,000"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/cK7vWn0p/images.jpg",
+    "playerName": "Mustafizur Rahman",
+    "playerCountry": "Bangladesh",
+    "playingRole": "Bowler",
+    "rating": 8.9,
+    "style": "Left",
+    "price": "$100,000"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/Dfs55mfp/Mashrafe-Mortaza.jpg",
+    "playerName": "Mashrafe Mortaza",
+    "playerCountry": "Bangladesh",
+    "playingRole": "Bowler",
+    "rating": 8.2,
+    "style": "Right",
+    "price": "$90,000"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/v6xgy8Hq/Liton-Das.jpg",
+    "playerName": "Liton Das",
+    "playerCountry": "Bangladesh",
+    "playingRole": "WK & Batsman",
+    "rating": 8.4,
+    "style": "Right",
+    "price": "$110,000"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/xqN04w6c/Andre-Russell.jpg",
+    "playerName": "Andre Russell",
+    "playerCountry": "West Indies",
+    "playingRole": "All-rounder",
+    "rating": 9.3,
+    "style": "Right",
+    "price": "$200,000"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/tpPryJhF/Chris-Gayle.jpg",
+    "playerName": "Chris Gayle",
+    "playerCountry": "West Indies",
+    "playingRole": "Batsman",
+    "rating": 9.0,
+    "style": "Left",
+    "price": "$180,000"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/DfrvngV0/Rashid-Khan.jpg",
+    "playerName": "Rashid Khan",
+    "playerCountry": "Afghanistan",
+    "playingRole": "Bowler",
+    "rating": 9.1,
+    "style": "Right",
+    "price": "$180,000"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/tw2Y53N9/David-Miller.jpg",
+    "playerName": "David Miller",
+    "playerCountry": "South Africa",
+    "playingRole": "Batsman",
+    "rating": 8.5,
+    "style": "Left",
+    "price": "$140,000"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/xSBkwbmH/David-Warner.jpg",
+    "playerName": "David Warner",
+    "playerCountry": "Australia",
+    "playingRole": "Batsman",
+    "rating": 9.2,
+    "style": "Left",
+    "price": "$190,000"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/b5MGTzyC/Dawid-Malan.jpg",
+    "playerName": "Dawid Malan",
+    "playerCountry": "England",
+    "playingRole": "Batsman",
+    "rating": 8.6,
+    "style": "Left",
+    "price": "$130,000"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/kVQxzx4Q/Sam-Curran.jpg",
+    "playerName": "Sam Curran",
+    "playerCountry": "England",
+    "playingRole": "All-rounder",
+    "rating": 8.8,
+    "style": "Left",
+    "price": "$170,000"
+  }
+]

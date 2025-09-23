@@ -1,1 +1,23 @@
 @import "tailwindcss";
+@plugin "daisyui";
+
+html {
+  background: #fff;
+  color: #131313;
+}
+
+body {
+  font-family: "Sora", sans-serif;
+}
+
+:root {
+  max-width: 1350px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.container {
+  margin: 0 auto
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
